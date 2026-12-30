@@ -1,0 +1,44 @@
+@server=http://localhost:4004
+@username=alice
+@password=
+
+
+### Employees
+# @name Employees_GET
+GET {{server}}/odata/v4/loop/Employees
+Authorization: Basic {{username}}:{{password}}
+
+
+### Employees
+# @name Employees_POST
+POST {{server}}/odata/v4/loop/Employees
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 31283908,
+  "Name": "Name-31283908",
+  "Salary": 17688414.31,
+  "Dept": "Dept-31283908"
+}
+
+
+### Employees
+# @name Employees_PATCH
+PATCH {{server}}/odata/v4/loop/Employees/31283908
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
+
+{
+  "ID": 31283908,
+  "Name": "Name-31283908",
+  "Salary": 17688414.31,
+  "Dept": "Dept-31283908"
+}
+
+
+### Employees
+# @name Employees_DELETE
+DELETE {{server}}/odata/v4/loop/Employees/31283908
+Content-Type: application/json
+Authorization: Basic {{username}}:{{password}}
