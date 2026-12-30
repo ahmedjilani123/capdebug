@@ -1,6 +1,6 @@
-# Getting Started
+# Getting Started for testing loop
 
-Welcome to your new project.
+Welcome to your loop project.
 
 It contains these folders and files, following our recommended project layout:
 
